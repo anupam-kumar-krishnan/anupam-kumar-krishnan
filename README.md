@@ -1,5 +1,5 @@
 # _Hello World!_
-👨‍💻A Software Engineer with **~3 years** of **professional experience** building **scalable SaaS and enterprise software**, **AI-powered products**, and **production systems**. Experienced in designing modern frontend architectures using **React.js**, **Next.js**, **TypeScript**, **Redux**, **Tailwind CSS**, and **Node.js**, while collaborating with cross-functional teams to deliver high-quality software.
+👨‍💻Software Engineer with **3 years** of **professional experience** building **scalable SaaS and enterprise software**, **AI-powered products**, and **production systems**. Experienced in designing modern frontend architectures using **React.js**, **Next.js**, **TypeScript**, **Redux**, **Tailwind CSS**, and **Node.js**, while collaborating with cross-functional teams to deliver high-quality software.
 
 
 ## _Work_
