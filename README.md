@@ -1,3 +1,5 @@
+
+
 # _Hello World!_
 👨‍💻Software Engineer with **3 years** of **professional experience** building **scalable SaaS and enterprise software**, **AI-powered products**, and **production systems**. Experienced in designing modern frontend architectures using **React.js**, **Next.js**, **TypeScript**, **Redux**, **Tailwind CSS**, and **Node.js**, while collaborating with cross-functional teams to deliver high-quality software.
 
@@ -22,7 +24,7 @@ Developer tool for testing REST APIs and WebSockets with request history and col
 - **Backend:** Node.js, Express.js, MySQL, MongoDB
 - **Tools:** Git, GitHub, Jira, Postman, Docker
 - **Deployment and Version Control:** Vercel, CI/CD
-- **Programming Language:** JavsScript (ES6+), C++
+- **Programming Language:** JavaScript (ES6+), C++
 <br>
 
 <!--
@@ -55,9 +57,3 @@ Developer tool for testing REST APIs and WebSockets with request history and col
 <a href="https://twitter.com/krishnan_anupan" target="_blank">
 <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="twitter" />
 </a>
-
-
-
-
-
-
