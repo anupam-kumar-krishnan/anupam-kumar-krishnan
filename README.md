@@ -22,7 +22,7 @@ Developer tool for testing REST APIs and WebSockets with request history and col
 - **Backend:** Node.js, Express.js, MySQL, MongoDB
 - **Tools:** Git, GitHub, Jira, Postman, Docker
 - **Deployment and Version Control:** Vercel, CI/CD
-- **Programming Language:** JavsScript (ES6+), C++
+- **Programming Language:** JavaScript (ES6+), C++
 <br>
 
 <!--
