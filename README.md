@@ -1,9 +1,9 @@
 # _Hello World!_
-👨‍💻Software Engineer with **3 years** of **professional experience** building **scalable SaaS and enterprise software**, **AI-powered products**, and **production systems**. Experienced in designing modern frontend architectures using **React.js**, **Next.js**, **TypeScript**, **Redux**, **Tailwind CSS**, and **Node.js**, while collaborating with cross-functional teams to deliver high-quality software.
+Software Engineer with **3 years** of **professional experience** building **scalable SaaS and enterprise software**, **AI-powered products**, and **production systems**. Experienced in designing modern frontend architectures using **React.js**, **Next.js**, **TypeScript**, **Redux**, **Tailwind CSS**, and **Node.js**, while collaborating with cross-functional teams to deliver high-quality software.
 
 
 ## _My Builds_
-- [Chalk](https://chalk-mocha.vercel.app/) · Docs and architecture diagrams in one workspace.
+- [Chalk](https://chalk-mocha.vercel.app/) · Collaborative docs and diagrams with workspaces.
 - [Framerly](https://framerly-shot.vercel.app/) · Turns screenshots into polished, framed visuals.
 - [Snappy UI Library](https://snappy-ui-six.vercel.app/) · Reusable React components, installable via CLI.
 - [Baarish](https://rain-jukebox.vercel.app/) · A rain jukebox that streams YouTube audio.
